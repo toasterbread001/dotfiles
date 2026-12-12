@@ -371,3 +371,10 @@ label:focus {
     margin-left: 0;
     opacity: 0;
 }
+#language {
+    color: #ffffff;
+    background-color: transparent;
+    padding: 0 0px;
+    margin: 0 4px;
+    font-weight: bold;
+}

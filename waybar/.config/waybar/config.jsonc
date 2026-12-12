@@ -13,6 +13,7 @@
 	"clock"
     ],
     "modules-right": [
+	"hyprland/language",
 	"mpris",
 	"group/tray-drawer"
     ],
@@ -216,5 +217,11 @@
         "status-icons": {
             "paused": "⏸"
         }
-    }
+    },
+    "hyprland/language": {
+    "format": "{}",
+    "format-en": "en-US",
+    "format-ru": "ru-RU",
+    "on-click": "hyprctl switchxkblayout current next"
+	}	
 }
