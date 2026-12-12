@@ -1,0 +1,26 @@
+[window]
+opacity = 0.875              # Прозрачность фона (от 0.0 до 1.0)
+decorations = "None"        # Убрать системные заголовки окна (рамку рисует сам Hyprland)
+padding = { x = 10, y = 10 } # Внутренние отступы от края окна до текста
+
+[font]
+size = 12.25
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font"
+style = "Bold"
+
+[cursor]
+style = { shape = "Block", blinking = "On" } # Курсор: "Block", "Underline" или "Beam"
+
+[colors.primary]
+background = "#000000"      # Чистый чёрный фон под твой Waybar
+foreground = "#ffffff"      # Ярко-белый текст
+
+[colors.cursor]
+text = "#000000"
+cursor = "#ffffff"
