@@ -1,0 +1,32 @@
+add_newline = true
+
+format = """
+$directory\
+$git_branch\
+$git_status\
+$cmd_duration\
+$line_break\
+$character"""
+
+[directory]
+style = "bold white"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[git_branch]
+symbol = " "
+style = "bold #61afef"
+format = "[$symbol$branch]($style) "
+
+[git_status]
+style = "bold #e06c75"
+format = "([$all_status$ahead_behind]($style) )"
+
+[cmd_duration]
+min_time = 2000
+style = "bold #808080"
+format = "[$duration]($style)"
+
+[character]
+success_symbol = "[❯](bold white)"
+error_symbol = "[❯](bold #e06c75)"
